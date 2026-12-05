@@ -12,7 +12,7 @@ Student-agnostic defaults applied across all workspaces and subjects unless over
 4. **Safe Code Escaping**: Render all source files through `scripts/pdf/render_pdf.py` so HTML, XML, and script tags are HTML-escaped and displayed verbatim.
 5. **Batched Clarifications**: Group any prompt ambiguities (multi-part practicals, grouped submissions, unclear runtime constraints) into a single concise message.
 6. **Approval Before Purge**: Present the audited PDF to the student and wait for explicit approval before creating the export `.zip` and purging `<vault_root>/work/<subject>/<P_ID>/`.
-7. **Terse Learnings**: Record each user revision or preference correction as a single imperative line in `learnings.md` (or `learning/global.md` if cross-subject).
+7. **Terse Learnings**: Record each subject-specific user revision or preference correction as a single imperative line in that subject's own folder (`<vault_root>/learning/subjects/<subject_slug>/learnings.md`), and record cross-subject rules in `<vault_root>/learning/global.md`.
 
 ## Default Layout Tokens
 ```yaml

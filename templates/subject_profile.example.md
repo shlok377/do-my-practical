@@ -1,6 +1,6 @@
 ---
 subject_slug: web
-subject_code: ET25BTCO001
+subject_code: CS301
 subject_name: Web Technology
 faculty: Prof. Example
 portal_url: https://classroom.google.com/c/example

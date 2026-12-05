@@ -27,7 +27,7 @@ Full lab-report structure:
 
 ```json
 {
-  "subject_code": "ET25BTCO001",
+  "subject_code": "CS301",
   "subject_name": "Web Technology",
   "subject_slug": "web",
   "practical_id": "P01",

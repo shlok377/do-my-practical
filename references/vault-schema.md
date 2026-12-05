@@ -43,7 +43,7 @@ Keep `index.md` compact so Step 3 reads only one index file plus the active subj
 
 | Subject Slug | Code | Name | Runtime | Profile |
 | :--- | :--- | :--- | :--- | :--- |
-| web | ET25BTCO001 | Web Technology | node:20-slim | [profile](learning/subjects/web/profile.md) |
+| web | CS301 | Web Technology | node:20-slim | [profile](learning/subjects/web/profile.md) |
 ```
 
 ## `ledger.md` State Machine
