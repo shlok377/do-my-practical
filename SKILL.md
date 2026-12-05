@@ -42,14 +42,14 @@ Prepare `<vault_root>/work/<subject_slug>/<P_ID>/inputs/`.
 - **Done when**: `inputs/` holds the full verified prompt and every ambiguity is resolved.
 
 ### 5. Docker Execution & Output Capture
-Implement clean solution files inside `<vault_root>/work/<subject_slug>/<P_ID>/src/`.
+Implement clean, raw student-style solution files inside `<vault_root>/work/<subject_slug>/<P_ID>/src/`, following every coding and anti-creativity rule in `universal_preferences.md` (bare-bones implementation, no comment spam, no generic demo labels, no animations/filler copy).
 - Run compilation, tests, and real executions inside `docker run --rm` using [`references/docker-recipes.md`](references/docker-recipes.md).
 - Capture real outputs into `outputs/` by matching the task to one of the 3 Output Surfaces in [`references/output-capture.md`](references/output-capture.md) (Pure Page/DOM, Browser-Chrome/Window/Xvfb, or Terminal/Artifact via `scripts/pdf/render_terminal.py`).
 - Inspect **every** generated PNG in `outputs/` with a vision/file-read tool to confirm readability, completeness, and match with real output.
 - **Done when**: Code runs cleanly in Docker and every PNG in `outputs/` passes visual inspection.
 
 ### 6. PDF Build & Audit
-Build `<vault_root>/work/<subject_slug>/<P_ID>/report.json` matching the subject's `pdf_pattern` and knobs in [`references/pdf-patterns.md`](references/pdf-patterns.md).
+Build `<vault_root>/work/<subject_slug>/<P_ID>/report.json` matching the subject's `pdf_pattern` and knobs in [`references/pdf-patterns.md`](references/pdf-patterns.md) (never invent `aim`/`theory`/`conclusion` in `standard` mode, never pass `NA` as a student ID, and never emit dividers).
 - Render `<ExportName>.pdf` and `report.html` inside `do-my-practical-pdf:latest` using `scripts/pdf/render_pdf.py`.
 - Run deterministic verification with `scripts/pdf/audit_pdf.py` (must exit `0`).
 - When the runtime supports subagents, dispatch a fresh auditor subagent against [`references/audit-checklist.md`](references/audit-checklist.md); otherwise perform an independent checklist audit on the rendered artifacts. Resolve any `REVISION_REQUIRED` findings before continuing.

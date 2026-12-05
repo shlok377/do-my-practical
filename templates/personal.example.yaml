@@ -9,11 +9,12 @@ student:
 
 defaults:
   pdf_pattern: "standard"          # standard | extended
-  code_style: "light"              # light | dark
+  code_style: "plain"              # plain | light | dark
+  show_meta_grid: false            # false | true
   terminal_theme: "dark"           # dark | light
-  accent_color: "#1a365d"          # hex color for headings and borders
+  accent_color: "#1a365d"          # hex color for headings
   font_family: "Liberation Sans, DejaVu Sans, sans-serif"
   mono_font: "Liberation Mono, DejaVu Sans Mono, monospace"
   header_template: "{subject_code} — {subject_name} | {practical_id}"
-  footer_template: "{roll_no} | {student_name}"
-  export_naming: "{roll_no}_{subject_slug}_{practical_id}"
+  footer_template: "{student_id} | {student_name}"
+  export_naming: "{student_id}_{subject_slug}_{practical_id}"

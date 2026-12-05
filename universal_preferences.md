@@ -27,10 +27,11 @@ Student-agnostic defaults applied across all workspaces and subjects unless over
 ## Default Layout Tokens
 ```yaml
 pdf_pattern: standard          # standard | extended
-code_style: light              # light | dark
+code_style: plain              # plain | light | dark
+show_meta_grid: false          # false (minimal header) | true (2-column metadata grid)
 terminal_theme: dark           # dark | light
 accent_color: "#1a365d"
 header_template: "{subject_code} — {subject_name} | {practical_id}"
-footer_template: "{roll_no} | {student_name}"
-export_naming: "{roll_no}_{subject_slug}_{practical_id}"
+footer_template: "{student_id} | {student_name}"
+export_naming: "{student_id}_{subject_slug}_{practical_id}"
 ```
