@@ -5,3 +5,4 @@ __pycache__/
 *.tmp
 *.swp
 .pytest_cache/
+skill-test/
