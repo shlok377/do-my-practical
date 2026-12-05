@@ -14,6 +14,16 @@ Student-agnostic defaults applied across all workspaces and subjects unless over
 6. **Approval Before Purge**: Present the audited PDF to the student and wait for explicit approval before creating the export `.zip` and purging `<vault_root>/work/<subject>/<P_ID>/`.
 7. **Terse Learnings**: Record each subject-specific user revision or preference correction as a single imperative line in that subject's own folder (`<vault_root>/learning/subjects/<subject_slug>/learnings.md`), and record cross-subject rules in `<vault_root>/learning/global.md`.
 
+## Anti-Creativity & Output Defaults
+1. **Bare-Bones Code**: Implement strictly what the practical asks for—no over-engineering, extra libraries, or unsolicited features.
+2. **Natural Student-Written Style**: Keep code raw, straightforward, and natural like a student-written program—avoid overly polished boilerplate, unnecessary abstractions, or enterprise-style formatting.
+3. **No Comment Spam**: Omit redundant, obvious, or boilerplate comments.
+4. **Zero UI Animations & Filler Copy**: For Web/UI labs, use plain, functional styling with zero animations/transitions and zero "Lorem Ipsum", marketing fluff, or filler descriptions.
+5. **No Generic Demo Placeholders**: Never write lazy placeholder labels like `"Demo Name 1"`, `"Demo Container"`, `"Person 1"`, `"Person 2"`, or `"Test Item"`; use concise, realistic domain values when sample data is required.
+6. **Strict Section Discipline**: Follow the configured `pdf_pattern` (`standard` or `extended`)—never invent extra sections (like Algorithm, Complexity, or Theory) unless the pattern or prompt asks for them.
+7. **No Dividers or Duplicate Headers/Footers**: Never insert `---`, `***`, or `<hr>` dividers, and never duplicate headers/footers inside the body (`@page` handles them).
+8. **Grouped Practicals Gate**: If a practical is grouped with others (e.g., Practicals 6–9), ask which ones to include before starting.
+
 ## Default Layout Tokens
 ```yaml
 pdf_pattern: standard          # standard | extended
