@@ -1,0 +1,223 @@
+:root {
+  --accent-color: #1a365d;
+  --accent-soft: #eef3f8;
+  --text-color: #1a202c;
+  --muted-color: #4a5568;
+  --border-color: #cbd5e0;
+  --font-family: "Liberation Sans", "DejaVu Sans", sans-serif;
+  --mono-font: "Liberation Mono", "DejaVu Sans Mono", monospace;
+  --code-bg: #f7fafc;
+  --code-fg: #1a202c;
+  --code-border: #cbd5e0;
+}
+
+@page {
+  size: A4;
+  margin: 22mm 16mm 20mm 16mm;
+  @top-left {
+    content: var(--header-text, "");
+    font-family: var(--font-family);
+    font-size: 8.5pt;
+    color: var(--muted-color);
+    border-bottom: 0.5pt solid var(--border-color);
+    padding-bottom: 4pt;
+    margin-bottom: 6pt;
+    width: 100%;
+  }
+  @bottom-left {
+    content: var(--footer-text, "");
+    font-family: var(--font-family);
+    font-size: 8.5pt;
+    color: var(--muted-color);
+    border-top: 0.5pt solid var(--border-color);
+    padding-top: 4pt;
+  }
+  @bottom-right {
+    content: "Page " counter(page) " of " counter(pages);
+    font-family: var(--font-family);
+    font-size: 8.5pt;
+    color: var(--muted-color);
+    border-top: 0.5pt solid var(--border-color);
+    padding-top: 4pt;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family);
+  font-size: 10.5pt;
+  line-height: 1.5;
+  color: var(--text-color);
+  margin: 0;
+  padding: 0;
+}
+
+.doc-header {
+  border-bottom: 2pt solid var(--accent-color);
+  padding-bottom: 10pt;
+  margin-bottom: 14pt;
+}
+
+.doc-header .eyebrow {
+  font-size: 9pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--accent-color);
+  margin-bottom: 4pt;
+}
+
+.doc-header h1 {
+  font-size: 16pt;
+  line-height: 1.25;
+  color: var(--text-color);
+  margin: 0 0 8pt 0;
+}
+
+.meta-grid {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 9pt;
+  background: var(--accent-soft);
+  border: 0.75pt solid var(--border-color);
+}
+
+.meta-grid td {
+  padding: 4pt 8pt;
+  border: 0.5pt solid var(--border-color);
+}
+
+.meta-grid .meta-label {
+  font-weight: 700;
+  color: var(--accent-color);
+  width: 16%;
+}
+
+section {
+  margin-bottom: 14pt;
+}
+
+h2 {
+  font-size: 12pt;
+  color: var(--accent-color);
+  border-left: 3pt solid var(--accent-color);
+  padding-left: 8pt;
+  margin: 12pt 0 6pt 0;
+  page-break-after: avoid;
+}
+
+h3 {
+  font-size: 10.5pt;
+  color: var(--text-color);
+  margin: 8pt 0 4pt 0;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 6pt 0;
+}
+
+ul, ol {
+  margin: 4pt 0 8pt 18pt;
+  padding: 0;
+}
+
+li {
+  margin-bottom: 3pt;
+}
+
+.code-block {
+  margin: 8pt 0 10pt 0;
+  border: 0.75pt solid var(--code-border);
+  border-radius: 4pt;
+  overflow: hidden;
+}
+
+.code-header {
+  background: var(--accent-soft);
+  color: var(--accent-color);
+  font-family: var(--mono-font);
+  font-size: 8.5pt;
+  font-weight: 700;
+  padding: 4pt 8pt;
+  border-bottom: 0.75pt solid var(--code-border);
+}
+
+pre {
+  margin: 0;
+  padding: 8pt 10pt;
+  background: var(--code-bg);
+  color: var(--code-fg);
+  font-family: var(--mono-font);
+  font-size: 8.8pt;
+  line-height: 1.42;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+code {
+  font-family: var(--mono-font);
+}
+
+table.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 8pt 0 10pt 0;
+  font-size: 9.5pt;
+  page-break-inside: avoid;
+}
+
+table.data-table caption {
+  text-align: left;
+  font-weight: 700;
+  color: var(--accent-color);
+  margin-bottom: 4pt;
+}
+
+table.data-table th {
+  background: var(--accent-color);
+  color: #ffffff;
+  font-weight: 700;
+  text-align: left;
+  padding: 5pt 8pt;
+  border: 0.5pt solid var(--accent-color);
+}
+
+table.data-table td {
+  padding: 4.5pt 8pt;
+  border: 0.5pt solid var(--border-color);
+}
+
+table.data-table tr:nth-child(even) td {
+  background: #f8fafc;
+}
+
+figure.output-figure {
+  margin: 8pt 0 12pt 0;
+  padding: 6pt;
+  border: 0.75pt solid var(--border-color);
+  border-radius: 4pt;
+  background: #ffffff;
+  text-align: center;
+  page-break-inside: avoid;
+}
+
+figure.output-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 195mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figure.output-figure figcaption {
+  margin-top: 6pt;
+  font-size: 8.8pt;
+  color: var(--muted-color);
+  font-style: italic;
+}

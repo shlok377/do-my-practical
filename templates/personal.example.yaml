@@ -1,0 +1,19 @@
+student:
+  name: "Jane Doe"
+  roll_no: "ET25BTCO001"
+  enrollment_no: "250101010001"
+  college: "Sample Institute of Engineering & Technology"
+  department: "Computer Engineering"
+  semester: "4"
+  batch: "A1"
+
+defaults:
+  pdf_pattern: "standard"          # standard | extended
+  code_style: "light"              # light | dark
+  terminal_theme: "dark"           # dark | light
+  accent_color: "#1a365d"          # hex color for headings and borders
+  font_family: "Liberation Sans, DejaVu Sans, sans-serif"
+  mono_font: "Liberation Mono, DejaVu Sans Mono, monospace"
+  header_template: "{subject_code} — {subject_name} | {practical_id}"
+  footer_template: "{roll_no} | {student_name}"
+  export_naming: "{roll_no}_{subject_slug}_{practical_id}"
